@@ -2,8 +2,6 @@
 
 A machine learning pipeline that tries to classify short videos of a person as truthful or deceptive using two signals: facial behavior (emotion, gaze, facial action units, head movement) and vocal/speech behavior (acoustic features, pauses, filler words, speech timing). Features are normalized per subject against that subject's own baseline video, then evaluated with subject-independent cross-validation.
 
-> **Research/educational project.** Facial and vocal cues are weak and inconsistent indicators of deception. Results from this code should not be used to judge real people or in any legal, hiring, or security setting.
-
 ## How It Works
 
 1. **Face feature extraction** (`openface_extraction.py`): Samples each video at 5 FPS, detects the face with OpenFace (RetinaFace), and runs OpenFace's multitask model to get per-frame emotion probabilities (8 classes), gaze yaw/pitch, and facial action unit (AU) activations, plus the face bounding box.
