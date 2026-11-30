@@ -120,9 +120,12 @@ Head movement and face-size change are computed between consecutive frames, and 
 
 | Features | Model | Accuracy | p-value |
 |---|---|---|---|
-| face | logistic regression | _TBD_ | _TBD_ |
-| voice | random forest | _TBD_ | _TBD_ |
-| both | random forest | _TBD_ | _TBD_ |
+| face | logistic regression | 0.505 | .455 |
+| face | random forest | 0.560 | 0.069 |
+| voice | logistic regression | 0.525 | 0.267 |
+| voice | random forest | 0.540 | 0.168 |
+| both | logistic regression | 0.540 | 0.129 |
+| both | random forest | 0.530 | 0.238 |
 
 ## Limitations
 
